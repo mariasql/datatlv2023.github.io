@@ -338,6 +338,10 @@ p {
   color: rgba(255, 255, 255, 0.9);
 }
 
+.hero-title-block .eyebrow {
+  font-size: clamp(24px, 3vw, 32px);
+}
+
 .hero-lead {
   max-width: 68ch;
   font-size: clamp(1.02rem, 1.8vw, 1.25rem);
@@ -608,7 +612,7 @@ p {
 
 .feature-photo-wide img {
   aspect-ratio: 16 / 9;
-  object-position: center 38%;
+  object-position: center 50%;
 }
 
 @media (min-width: 768px) {
@@ -647,7 +651,7 @@ p {
   }
 
   .feature-photo-wide img {
-    object-position: center top;
+    object-position: center 50%;
   }
 }
 
