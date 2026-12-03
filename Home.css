@@ -314,7 +314,7 @@ p {
   inset: 0;
   background:
     linear-gradient(115deg, rgba(6, 15, 32, 0.8) 10%, rgba(9, 37, 84, 0.56) 54%, rgba(9, 108, 95, 0.4) 100%),
-    url("images/hero images/untitled-255.jpg") center/cover no-repeat;
+    url("images/hero gif experiment.gif") center/cover no-repeat;
 }
 
 .page-hero {
