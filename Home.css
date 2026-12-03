@@ -385,13 +385,16 @@ p {
 }
 
 @media (max-width: 768px) {
-  .hero-title-block {
-    position: relative;
-    top: -110px;
+  .hero-content {
+    transform: translateY(-110px);
   }
 }
 
 @media (max-width: 640px) {
+  .hero-title-block .eyebrow {
+    font-size: clamp(18px, 5vw, 22px);
+  }
+
   .hero-meta {
     width: 100%;
     padding: 18px 20px;
@@ -414,10 +417,6 @@ p {
     margin: 0;
     padding: 0;
     border: 0;
-  }
-
-  .hero-lead {
-    display: none;
   }
 }
 
