@@ -339,7 +339,7 @@ p {
 }
 
 .hero-title-block .eyebrow {
-  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-size: clamp(24px, 3vw, 32px);
 }
 
 .hero-lead {
