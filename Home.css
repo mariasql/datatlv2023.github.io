@@ -338,6 +338,10 @@ p {
   color: rgba(255, 255, 255, 0.9);
 }
 
+.hero-title-block .eyebrow {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
 .hero-lead {
   max-width: 68ch;
   font-size: clamp(1.02rem, 1.8vw, 1.25rem);
