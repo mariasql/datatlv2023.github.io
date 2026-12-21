@@ -855,6 +855,31 @@ p {
   border: 0;
 }
 
+.video-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.video-card {
+  min-width: 0;
+}
+
+.video-card h3 {
+  margin-bottom: 8px;
+  color: #223451;
+}
+
+.video-speaker {
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.video-card .video-frame {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
 .sponsor-tier {
   margin-top: 12px;
 }
@@ -967,7 +992,8 @@ button:focus-visible {
 
 @media (min-width: 700px) {
   .split-section,
-  .split-section-visual {
+  .split-section-visual,
+  .video-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
