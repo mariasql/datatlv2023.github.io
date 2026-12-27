@@ -326,6 +326,39 @@ p {
   padding-top: 56px;
 }
 
+.knowledge-hub-hero {
+  min-height: 300px;
+  height: 300px;
+  padding-top: 72px;
+  align-items: end;
+}
+
+.knowledge-hub-hero .hero-content {
+  padding-top: 12px;
+  padding-bottom: 24px;
+}
+
+.knowledge-hub-hero .hero-lead {
+  margin-top: 10px;
+  padding: 12px 16px;
+  font-size: clamp(0.95rem, 1.4vw, 1.1rem);
+  line-height: 1.45;
+}
+
+.knowledge-hub-hero .hero-actions {
+  margin-top: 14px;
+}
+
+.knowledge-catalog {
+  padding-top: clamp(40px, 5vw, 56px);
+}
+
+.catalog-actions {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 28px;
+}
+
 .hero-content {
   position: relative;
   z-index: 2;
@@ -387,6 +420,17 @@ p {
 @media (max-width: 768px) {
   .hero-content {
     transform: translateY(-110px);
+  }
+
+  .knowledge-hub-hero {
+    height: auto;
+    min-height: 260px;
+    padding-top: 64px;
+  }
+
+  .knowledge-hub-hero .hero-content {
+    transform: none;
+    padding-top: 16px;
   }
 }
 
